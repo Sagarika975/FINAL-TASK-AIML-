@@ -152,12 +152,4 @@ This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
 
-**Venkat** - [GitHub Profile](https://github.com/venkat16640)
-
----
-
-<p align="center">
-  Made with ❤️ for AI/ML Final Task
-</p>
